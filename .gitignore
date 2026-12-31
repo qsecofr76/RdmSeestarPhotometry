@@ -6,6 +6,11 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
 # OS files
 .DS_Store
 Thumbs.db

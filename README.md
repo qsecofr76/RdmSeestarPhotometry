@@ -18,7 +18,13 @@ Applicazione desktop Python (PyQt6 + Matplotlib) con tema **Obsidian / Neon** pe
   - Esporta la curva di luce in **PDF A4 orizzontale (300 DPI)** su sfondo bianco pronto per la stampa, con statistiche e impostazioni attive.
   - Salva automaticamente accanto al PDF un file **`.json`** con tutti i parametri (nome oggetto/esopianeta, cartella, stella, ensemble/confronto, opzioni e orari di transito), ricaricabile in un clic tramite **Carica salvataggio (.json)...**.
 
-## Installazione e avvio (Windows)
+## Download Windows (.exe standalone)
+
+Scarica l'eseguibile pronto all'uso (non richiede Python) dalla pagina **[GitHub Releases](https://github.com/qsecofr76/RdmSeestarPhotometry/releases/latest)**:
+- `RDMSeestarPhotometry.exe`
+- `SHA256SUMS.txt`
+
+## Installazione da sorgenti (Windows)
 
 ```powershell
 git clone https://github.com/qsecofr76/RdmSeestarPhotometry.git
